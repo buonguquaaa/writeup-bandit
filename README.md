@@ -1,6 +1,6 @@
 # writeup-bandit
 
-#Lever 0
+#Level 0
 
 Level Goal: The goal of this level is for you to log into the game using SSH. The host to which you need to connect is bandit.labs.overthewire.org, on port 2220. The username is bandit0 and the password is bandit0. Once logged in, go to the Level 1 page to find out how to beat Level 1.
 
@@ -19,7 +19,7 @@ Lever này ta chỉ cần đọc file readme bằng cat là xong
 
 ![image](https://github.com/user-attachments/assets/f70035d9-d376-4774-bc03-af88bf9d6f10)
 
-Pass: ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If
+Pass: (đã ẩn — tự làm để lấy mật khẩu của bạn)
 
 
 #Level 1 → Level 2
@@ -32,7 +32,7 @@ Vì tên file đặc biệt nên không thể mở bằng cách thông thường
 
 ![image](https://github.com/user-attachments/assets/9b83dc8e-c452-4a63-b495-11dadb4f8fed)
 
-Pass: 263JGJPfgU6LtdEvgfWU1XP5yac29mFx
+Pass: (đã ẩn — tự làm để lấy mật khẩu của bạn)
 
 
 #Level 2 -> Level 3
@@ -43,7 +43,7 @@ thấy môt file có tên là "spaces in this filename". đọc thử bằng cat
 
 ![image](https://github.com/user-attachments/assets/9990d37c-5a7b-4ec8-ad81-5eb4edd32ebf)
 
-Pass: MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx
+Pass: (đã ẩn — tự làm để lấy mật khẩu của bạn)
 
 
 #Level 3 -> Level 4
@@ -54,7 +54,7 @@ Có một thư mục tên là "inhere". Để list ra tất cả các file trong
 
 ![image](https://github.com/user-attachments/assets/219a13e7-344f-45b3-9291-b9649643fe43)
 
-Pass: 2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ
+Pass: (đã ẩn — tự làm để lấy mật khẩu của bạn)
 
 
 #Level 4 -> Level 5
@@ -65,7 +65,7 @@ List ra các file trong thư mục inhere. Dùng file để check thuộc tính 
 
 ![image](https://github.com/user-attachments/assets/b0e2a3a7-18a6-4cc9-b5ce-9b61f43004f1)
 
-Pass: 4oQYVPkxZOOEOO5pTW81FB8j8lxXGUQw
+Pass: (đã ẩn — tự làm để lấy mật khẩu của bạn)
 
 
 #Level 5 -> Level 6
